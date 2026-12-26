@@ -665,7 +665,7 @@
         "uuid": "83d88835-dd9d-4acb-be3c-26e011a35cb4"
       }
     ],
-    "used_designators": "#PWR1-138,Audio1-6,C1-69,D1-4,F1,L1,LED1-3,Q1-2,R1-67,SW1-5,TP1-2,U1-12,USB1,X1",
+    "used_designators": "#PWR1-140,Audio1-6,C1-69,D1-4,F1,H1,L1,LED1-3,Q1-2,R1-67,SW1-5,TP1-2,U1-12,USB1,X1",
     "variants": []
   },
   "sheets": [
